@@ -1,0 +1,24 @@
+//
+//  ContentView.swift
+//  lesson5
+//
+//  Created by 114-2Workshop17 on 2026/4/21.
+//
+
+import SwiftUI
+
+struct ContentView: View {
+    var body: some View {
+        VStack {
+            Image(systemName: "globe")
+                .imageScale(.large)
+                .foregroundStyle(.tint)
+            Text("Hello, world!")
+        }
+        .padding()
+    }
+}
+
+#Preview {
+    ContentView()
+}
